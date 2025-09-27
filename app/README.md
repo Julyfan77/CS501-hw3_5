@@ -1,0 +1,3 @@
+- Username and password input fields
+- Material 3 `OutlinedTextField` and `Button`
+- Shows an error message if fields are empty when submitting
